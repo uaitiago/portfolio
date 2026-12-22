@@ -125,3 +125,20 @@ a:focus-visible,button:focus-visible {
     outline:3px solid white;
 }
 
+
+/* Player dos vídeos do portfólio */
+
+.video-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #000;
+    overflow: hidden;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
