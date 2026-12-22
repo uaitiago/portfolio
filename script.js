@@ -1,17 +1,105 @@
 // Idioma e filtro iniciais
 let lang = 'pt';
 let filter = 'all';
+// Links dos vídeos do portfólio
+const videos = {
+    gaming: 'https://www.youtube.com/watch?v=16R1bPJV7pk',
+    shorts: '',
+    commercial: '',
+    faceless: '',
+    events: '',
+    realestate: '',
+    longform: ''
+};
 
 // Projetos: categoria, título PT, título EN, descrição PT, descrição EN, cor e ícone.
+
 const data = [
-    ['gaming','Gaming & Gameplay','Gaming & Gameplay','Highlights, montagens, memes e cortes de lives.','Highlights, montages, memes and stream clips.','#673ab7','🎮'],
-    ['social','Reels, Shorts & TikTok','Reels, Shorts & TikTok','Cortes dinâmicos e legendas animadas.','Dynamic cuts and animated captions.','#a33758','▣'],
-    ['commercial','Vídeos publicitários','Commercial Videos','Conteúdo promocional para marcas e produtos.','Promotional content for brands and products.','#a55b29','◈'],
-    ['youtube','Canais Dark','Faceless YouTube','Storytelling, curiosidades e imagens de apoio.','Storytelling, documentaries and B-roll.','#235f8d','◎'],
-    ['film','Eventos & Filmmaking','Events & Filmmaking','Retrospectivas e edição cinematográfica.','Event recaps and cinematic editing.','#8b673c','◉'],
-    ['commercial','Mercado imobiliário','Real Estate','Apresentação de imóveis e ambientes.','Property tours and interiors.','#36776c','⌂'],
-    ['youtube','YouTube — Vídeos longos','YouTube — Long Form','Vlogs, tutoriais e entretenimento.','Vlogs, tutorials and entertainment.','#9c3d36','▶']
+    // 01 - Gameplay
+    [
+        'gaming',
+        'Gaming & Gameplay',
+        'Gaming & Gameplay',
+        'Highlights, montagens, memes e cortes de lives.',
+        'Highlights, montages, memes and stream clips.',
+        '#673ab7',
+        '🎮',
+        videos.gaming
+    ],
+
+    // 02 - Reels, Shorts e TikTok
+    [
+        'social',
+        'Reels, Shorts & TikTok',
+        'Reels, Shorts & TikTok',
+        'Cortes dinâmicos e legendas animadas.',
+        'Dynamic cuts and animated captions.',
+        '#a33758',
+        '▣',
+        videos.shorts
+    ],
+
+    // 03 - Publicidade
+    [
+        'commercial',
+        'Vídeos publicitários',
+        'Commercial Videos',
+        'Conteúdo promocional para marcas e produtos.',
+        'Promotional content for brands and products.',
+        '#a55b29',
+        '◈',
+        videos.commercial
+    ],
+
+    // 04 - Canal Dark
+    [
+        'youtube',
+        'Canais Dark',
+        'Faceless YouTube',
+        'Storytelling, curiosidades e imagens de apoio.',
+        'Storytelling, documentaries and B-roll.',
+        '#235f8d',
+        '◎',
+        videos.faceless
+    ],
+
+    // 05 - Eventos
+    [
+        'film',
+        'Eventos & Filmmaking',
+        'Events & Filmmaking',
+        'Retrospectivas e edição cinematográfica.',
+        'Event recaps and cinematic editing.',
+        '#8b673c',
+        '◉',
+        videos.events
+    ],
+
+    // 06 - Imobiliário
+    [
+        'commercial',
+        'Mercado imobiliário',
+        'Real Estate',
+        'Apresentação de imóveis e ambientes.',
+        'Property tours and interiors.',
+        '#36776c',
+        '⌂',
+        videos.realestate
+    ],
+
+    // 07 - YouTube
+    [
+        'youtube',
+        'YouTube — Vídeos longos',
+        'YouTube — Long Form',
+        'Vlogs, tutoriais e entretenimento.',
+        'Vlogs, tutorials and entertainment.',
+        '#9c3d36',
+        '▶',
+        videos.longform
+    ]
 ];
+
 
 // Alterna o idioma
 function setLang(l) {
@@ -46,7 +134,24 @@ function render() {
     ['commercial',pt?'Comercial':'Commercial'],
     ['film','Filmmaking']].map(([v,t])=>`<button class="${filter===v?'active':''}" onclick="filter='${v}';render()">${t}</button>`).join('')}</div>
         <div class="grid">${data.filter(d=>filter==='all'||d[0]===filter).map(d=>`<article class="card">
-        <div class="thumb" style="background:linear-gradient(135deg,${d[5]},#101117)">${d[6]}</div>
+        
+${d[7] ? `
+    <div class="video-container">
+        <iframe
+            src="${d[7]}"
+            title="${d[pt ? 1 : 2]}"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen>
+        </iframe>
+    </div>
+` : `
+    <div class="thumb"
+         style="background:linear-gradient(135deg,${d[5]},#101117)">
+        ${d[6]}
+    </div>
+`}
+
         <div class="info">
         <h3>${d[pt?1:2]}</h3>
         <p>${d[pt?3:4]}</p>
