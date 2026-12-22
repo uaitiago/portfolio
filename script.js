@@ -6,7 +6,7 @@ const videos = {
     gaming: 'https://www.youtube.com/embed/16R1bPJV7pk',
     shorts: '',
     commercial: '',
-    faceless: 'https://www.youtube.com/shorts/DyCoIBFJp4U',
+    faceless: 'https://www.youtube.com/embed/DyCoIBFJp4U',
     events: '',
     realestate: '',
     longform: ''
