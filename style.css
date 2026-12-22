@@ -125,9 +125,6 @@ a:focus-visible,button:focus-visible {
     outline:3px solid white;
 }
 
-
-/* Player dos vídeos do portfólio */
-
 .video-container {
     position: relative;
     width: 100%;
@@ -141,4 +138,28 @@ a:focus-visible,button:focus-visible {
     height: 100%;
     border: none;
     display: block;
+}
+/* Formato dos vídeos horizontais */
+.video-container.horizontal {
+    aspect-ratio: 16 / 9;
+}
+
+/* Formato dos vídeos verticais */
+.video-container.vertical {
+    aspect-ratio: 9 / 16;
+    max-width: 320px;
+    margin: 0 auto;
+}
+
+/* Configuração do player */
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+/* Evita que os cartões sejam esticados */
+.grid {
+    align-items: start;
 }
