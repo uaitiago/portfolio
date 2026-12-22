@@ -9,7 +9,7 @@ const videos = {
     faceless: 'https://www.youtube.com/embed/DyCoIBFJp4U',
     events: '',
     realestate: '',
-    longform: ''
+    longform: 'https://www.youtube.com/embed/ZzDK7iKHKPQ'
 };
 
 // Projetos: categoria, título PT, título EN, descrição PT, descrição EN, cor e ícone.
