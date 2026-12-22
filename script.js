@@ -168,7 +168,24 @@ ${d[7] ? `
         <small>03 / ${pt?'CONTATO':'CONTACT'}</small>
         <h2>${pt?'Vamos criar algo juntos?':'Let’s create something together?'}</h2>
         <p>${pt?'Disponível para projetos pontuais e parcerias recorrentes.':'Available for one-time projects and ongoing collaborations.'}</p>
-        <a class="btn primary" href="https://wa.me/5562981827344">WhatsApp</a> <a class="btn" href="https://instagram.com/uai.tiago">Instagram</a> 
+        
+        <a
+            class="btn primary"
+            href="https://wa.me/5562981827344"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            WhatsApp ↗
+        </a>
+        <a
+            class="btn"
+            href="https://instagram.com/uai.tiago"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            Instagram ↗
+        </a>
+
         <a
             class="btn"
             href="https://mail.google.com/mail/?view=cm&fs=1&to=tiago.antonio281@gmail.com"
