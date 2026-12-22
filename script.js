@@ -3,7 +3,7 @@ let lang = 'pt';
 let filter = 'all';
 // Links dos vídeos do portfólio
 const videos = {
-    gaming: 'https://www.youtube.com/watch?v=16R1bPJV7pk',
+    gaming: 'https://www.youtube.com/embed/16R1bPJV7pk',
     shorts: '',
     commercial: '',
     faceless: '',
