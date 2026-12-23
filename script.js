@@ -7,7 +7,7 @@ const videos = {
     shorts: 'https://www.youtube.com/embed/plmLUw3uuBc',
     commercial: 'https://www.youtube.com/embed/s1VKH9jiX78',
     faceless: 'https://www.youtube.com/embed/DyCoIBFJp4U',
-    events: '',
+    events: 'https://www.youtube.com/embed/SN1gF-t2kkU',
     realestate: 'https://www.youtube.com/embed/YphPeIM_gdI',
     longform: 'https://www.youtube.com/embed/ZzDK7iKHKPQ'
 };
