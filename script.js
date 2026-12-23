@@ -4,7 +4,7 @@ let filter = 'all';
 // Links dos vídeos do portfólio
 const videos = {
     gaming: 'https://www.youtube.com/embed/16R1bPJV7pk',
-    shorts: '',
+    shorts: 'https://www.youtube.com/embed/plmLUw3uuBc',
     commercial: 'https://www.youtube.com/embed/s1VKH9jiX78',
     faceless: 'https://www.youtube.com/embed/DyCoIBFJp4U',
     events: '',
