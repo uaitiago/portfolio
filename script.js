@@ -136,7 +136,7 @@ function render() {
         <div class="grid">${data.filter(d=>filter==='all'||d[0]===filter).map(d=>`<article class="card">
         
 ${d[7] ? `
-    <div class="video-container ${d[0] === 'social' ? 'vertical' : 'horizontal'}">
+    <div class="video-container">
         <iframe
             src="${d[7]}"
             title="${d[pt ? 1 : 2]}"
